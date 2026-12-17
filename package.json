@@ -1,0 +1,40 @@
+{
+  "name": "fristen-rechner-de",
+  "version": "1.0.0",
+  "description": "Zero-dependency calculator for German statutory notice periods (BGB, TKG), administrative appeal deadlines (SGG, VwGO, AO incl. 4-day postal rule), and SGB XI care benefits.",
+  "type": "module",
+  "main": "./fristen-de.mjs",
+  "exports": {
+    ".": "./fristen-de.mjs"
+  },
+  "files": [
+    "fristen-de.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.mjs"
+  },
+  "keywords": [
+    "fristen",
+    "kuendigungsfrist",
+    "widerspruchsfrist",
+    "pflegegeld",
+    "sgb-xi",
+    "bgb",
+    "germany"
+  ],
+  "author": "Marvin Mörsberger (MoersbergerIT) <kontakt@moersbergerit.de> (https://www.moersbergerit.de/)",
+  "license": "MIT",
+  "homepage": "https://vertragsheld.moersbergerit.de/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/moersberger-cmd/fristen-rechner-de.git"
+  },
+  "bugs": {
+    "url": "https://github.com/moersberger-cmd/fristen-rechner-de/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,47 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "fristen-rechner-de"
+version = "1.0.0"
+description = "Zero-dependency calculator for German statutory notice periods (BGB, TKG), administrative appeal deadlines (SGG, VwGO, AO incl. 4-day postal rule), and SGB XI care benefits."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+  {name = "Marvin Mörsberger (MoersbergerIT)", email = "kontakt@moersbergerit.de"}
+]
+keywords = ["fristen", "kuendigungsfrist", "widerspruchsfrist", "pflegegeld", "sgb-xi", "bgb", "germany"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Operating System :: OS Independent",
+]
+
+[project.urls]
+"Homepage" = "https://vertragsheld.moersbergerit.de/"
+"GewerbeHeld" = "https://gewerbeheld.moersbergerit.de/"
+"WiderspruchHeld" = "https://widerspruchheld.moersbergerit.de/"
+"AnspruchHeld" = "https://anspruchheld.moersbergerit.de/"
+"Pflegegeld-Rechner" = "https://pflegegeld.moersbergerit.de/"
+"Repository" = "https://github.com/moersberger-cmd/fristen-rechner-de"
+
+[tool.hatch.build.targets.wheel]
+only-include = ["fristen_de.py"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"fristen_de.py" = "fristen_de.py"
+
+[tool.hatch.build.targets.sdist]
+include = [
+  "fristen_de.py",
+  "README.md",
+  "LICENSE",
+  "tests/*.py",
+]
